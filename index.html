@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eduth Mozo — Desarrollador Web y de Videojuegos</title>
+  <meta name="description" content="Portafolio de Eduth Jose Mozo Vargas: desarrollador web (React, Angular, Next.js, PHP), videojuegos en Godot y docente de tecnología y robótica en Santa Marta, Colombia.">
+  <meta name="theme-color" content="#07080c">
+  <meta property="og:title" content="Eduth Mozo — Desarrollador Web y de Videojuegos">
+  <meta property="og:description" content="Desarrollo web, videojuegos en Godot y robótica educativa.">
+  <meta property="og:image" content="assets/img/voltstate-constructor.webp">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" href="assets/img/logo-cat.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Iconos SVG reutilizables -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></g></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></g></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+      <symbol id="i-external" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
+      <symbol id="i-star" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2Z"/></symbol>
+      <symbol id="i-gamepad" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 12h4M8 10v4M15 13h.01M18 11h.01"/><rect x="2" y="6" width="20" height="12" rx="4"/></g></symbol>
+      <symbol id="i-code" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></symbol>
+      <symbol id="i-cpu" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></g></symbol>
+      <symbol id="i-cap" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></g></symbol>
+      <symbol id="i-cube" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="m12 2 9 5v10l-9 5-9-5V7l9-5Z"/><path d="m3 7 9 5 9-5M12 12v10"/></g></symbol>
+      <symbol id="i-award" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.5 13 17 22l-5-3-5 3 1.5-9"/></g></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></symbol>
+    </defs>
+  </svg>
+
+  <a class="skip" href="#main">Saltar al contenido</a>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <div class="nav__inner container">
+      <a href="#inicio" class="brand" aria-label="Inicio">
+        <img src="assets/img/cat-pc.gif" alt="" width="40" height="40">
+        <span>eduth<b>.dev</b></span>
+      </a>
+      <nav class="nav__links" id="navLinks" aria-label="Principal">
+        <a href="#stack">Stack</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#experiencia">Experiencia</a>
+        <a href="#github">GitHub</a>
+        <a href="#contacto" class="nav__cta">Contacto</a>
+      </nav>
+      <button class="nav__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks">
+        <svg class="ico"><use href="#i-menu"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <p class="pill"><span class="dot"></span>Disponible para proyectos</p>
+          <h1>Hola, soy <span class="grad">Eduth Mozo</span>.<br>Construyo webs, videojuegos y robots.</h1>
+          <p class="lead">Desarrollador web y de videojuegos, y docente de Tecnología y Robótica. Me gusta convertir la electrónica y el código en experiencias que se puedan tocar, jugar y aprender.</p>
+          <div class="hero__cta">
+            <a href="#proyectos" class="btn btn--primary">Ver proyectos <svg class="ico"><use href="#i-arrow"/></svg></a>
+            <a href="https://github.com/mozoeduth-source" target="_blank" rel="noopener" class="btn btn--ghost"><svg class="ico"><use href="#i-github"/></svg> GitHub</a>
+          </div>
+          <ul class="hero__facts">
+            <li><svg class="ico"><use href="#i-code"/></svg> Web fullstack</li>
+            <li><svg class="ico"><use href="#i-gamepad"/></svg> Godot</li>
+            <li><svg class="ico"><use href="#i-cpu"/></svg> Arduino · ESP32</li>
+          </ul>
+        </div>
+        <div class="hero__visual">
+          <div class="window">
+            <div class="window__bar"><i></i><i></i><i></i><span>voltstate.godot</span></div>
+            <img src="assets/img/voltstate-camina.gif" alt="El ingeniero de Voltstate caminando, animación en pixel art" class="pixel" width="784" height="528">
+          </div>
+          <div class="float-card float-card--a"><svg class="ico"><use href="#i-gamepad"/></svg><div><b>Voltstate</b><small>en desarrollo</small></div></div>
+          <div class="float-card float-card--b"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="" width="22" height="22"><div><b>8 tecnologías</b><small>web</small></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STACK -->
+    <section class="section" id="stack">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">Stack</p>
+          <h2>Tecnologías con las que trabajo</h2>
+        </header>
+
+        <div class="stack reveal">
+          <article class="stack__group">
+            <h3><svg class="ico"><use href="#i-code"/></svg> Frontend</h3>
+            <ul class="chips">
+              <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="" width="28" height="28">HTML</li>
+              <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="" width="28" height="28">CSS</li>
+              <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="" width="28" height="28">JavaScript</li>
+              <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="" width="28" height="28">React</li>
+              <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angularjs/angularjs-original.svg" alt="" width="28" height="28">Angular</li>
+              <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" alt="" width="28" height="28" class="invert">Next.js</li>
+              <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" alt="" width="28" height="28">Bootstrap</li>
+            </ul>
+          </article>
+          <article class="stack__group">
+            <h3><svg class="ico"><use href="#i-cpu"/></svg> Backend</h3>
+            <ul class="chips">
+              <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" alt="" width="28" height="28">PHP</li>
+            </ul>
+          </article>
+          <article class="stack__group">
+            <h3><svg class="ico"><use href="#i-gamepad"/></svg> Videojuegos y 3D</h3>
+            <ul class="chips">
+              <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/godot/godot-original.svg" alt="" width="28" height="28">Godot</li>
+              <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/unity/unity-original.svg" alt="" width="28" height="28" class="invert">Unity</li>
+              <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/blender/blender-original.svg" alt="" width="28" height="28">Blender</li>
+            </ul>
+          </article>
+          <article class="stack__group">
+            <h3><svg class="ico"><use href="#i-cube"/></svg> Robótica y electrónica</h3>
+            <ul class="chips">
+              <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg" alt="" width="28" height="28">Arduino</li>
+              <li><span class="chip-ico">⚡</span>ESP32</li>
+              <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/raspberrypi/raspberrypi-original.svg" alt="" width="28" height="28">Raspberry Pi</li>
+              <li><span class="chip-ico">🖨️</span>Impresión 3D</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section class="section section--alt" id="proyectos">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">Proyectos</p>
+          <h2>Lo que he construido</h2>
+        </header>
+
+        <!-- Voltstate destacado -->
+        <article class="feature reveal">
+          <div class="feature__media">
+            <button class="shot shot--main" data-full="assets/img/voltstate-constructor.webp" aria-label="Ampliar: constructor de robots">
+              <img src="assets/img/voltstate-constructor.webp" alt="Pantalla de ensamblaje de Voltstate: eligiendo la cabeza del robot (Ojo PIR) con sus estadísticas de energía y pines" class="pixel" loading="lazy" width="1920" height="1080">
+            </button>
+            <div class="feature__thumbs">
+              <button class="shot" data-full="assets/img/voltstate-circuito.webp" aria-label="Ampliar: pantalla de circuito">
+                <img src="assets/img/voltstate-circuito.webp" alt="Pantalla de circuito: las piezas del robot conectadas a los pines de la placa" class="pixel" loading="lazy" width="1280" height="720">
+              </button>
+              <button class="shot" data-full="assets/img/voltstate-bloques.webp" aria-label="Ampliar: programación por bloques">
+                <img src="assets/img/voltstate-bloques.webp" alt="Programación del robot con bloques: condiciones, repeticiones y sensores" class="pixel" loading="lazy" width="1280" height="720">
+              </button>
+              <button class="shot" data-full="assets/img/voltstate-mundo.webp" aria-label="Ampliar: mundo del juego">
+                <img src="assets/img/voltstate-mundo.webp" alt="Mundo de Voltstate: bosque en pixel art generado por semilla" class="pixel" loading="lazy" width="1280" height="720">
+              </button>
+            </div>
+          </div>
+          <div class="feature__body">
+            <p class="badge"><svg class="ico"><use href="#i-star"/></svg> Proyecto destacado · en desarrollo</p>
+            <h3>Voltstate</h3>
+            <p>Videojuego en Godot donde construyes robots con piezas que son componentes reales de electrónica: la rueda es un motor, el brazo un servo y el visor un sensor PIR o ultrasónico. Sales a recolectar materiales, vuelves a la base, fabricas y mejoras tu robot.</p>
+            <p>Pensado para chicos de 10 a 15 años, para que aprendan electrónica jugando. Cada pieza cambia las estadísticas del robot, su consumo de energía (mA) y los pines que ocupa; después se conecta a la placa y se programa con bloques.</p>
+            <ul class="tags">
+              <li>Godot 4</li><li>GDScript</li><li>Pixel art</li><li>Mundo procedural</li><li>Electrónica educativa</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Voltstate en el editor de Godot -->
+        <div class="behind reveal">
+          <h3 class="behind__title"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/godot/godot-original.svg" alt="" width="22" height="22"> Voltstate en el editor de Godot</h3>
+          <div class="behind__grid">
+            <figure>
+              <button class="shot" data-full="assets/img/voltstate-editor-escena.webp" aria-label="Ampliar: escena del taller en el editor">
+                <img src="assets/img/voltstate-editor-escena.webp" alt="Editor de Godot con la escena del taller de Voltstate: árbol de nodos y lienzo 2D con la interfaz del constructor" loading="lazy" width="1372" height="772">
+              </button>
+              <figcaption>Escena del taller: árbol de nodos e interfaz del constructor.</figcaption>
+            </figure>
+            <figure>
+              <button class="shot" data-full="assets/img/voltstate-editor-script.webp" aria-label="Ampliar: código GDScript en el editor">
+                <img src="assets/img/voltstate-editor-script.webp" alt="Editor de scripts de Godot mostrando el código GDScript del taller de Voltstate" loading="lazy" width="1372" height="772">
+              </button>
+              <figcaption>Lógica del taller escrita en GDScript.</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <!-- Otros proyectos -->
+        <div class="cards">
+          <article class="card reveal">
+            <button class="card__media shot" data-full="assets/img/destacado.webp" aria-label="Ampliar imagen">
+              <img src="assets/img/destacado.webp" alt="Detección de los puntos de la mano con visión por computador" loading="lazy">
+            </button>
+            <div class="card__body">
+              <h3>Seguimiento de manos</h3>
+              <p>Detección de los puntos clave de la mano con visión por computador.</p>
+              <ul class="tags"><li>Visión artificial</li></ul>
+            </div>
+          </article>
+          <article class="card reveal">
+            <button class="card__media shot" data-full="assets/img/web.webp" aria-label="Ampliar imagen">
+              <img src="assets/img/web.webp" alt="Panel administrativo web con tarjetas de estadísticas" loading="lazy">
+            </button>
+            <div class="card__body">
+              <h3>Panel administrativo web</h3>
+              <p>Aplicación web con base de datos y panel de registros para un cliente.</p>
+              <ul class="tags"><li>PHP</li><li>Bootstrap</li></ul>
+            </div>
+          </article>
+          <article class="card reveal">
+            <button class="card__media shot" data-full="assets/img/singbot.webp" aria-label="Ampliar imagen">
+              <img src="assets/img/singbot.webp" alt="Robot SingBot junto a un portátil con cámara" loading="lazy">
+            </button>
+            <div class="card__body">
+              <h3>SingBot</h3>
+              <p>Robot móvil controlado desde el computador con cámara.</p>
+              <ul class="tags"><li>Robótica</li><li>Arduino</li></ul>
+            </div>
+          </article>
+          <article class="card reveal">
+            <button class="card__media shot" data-full="assets/img/modelado-3d.webp" aria-label="Ampliar imagen">
+              <img src="assets/img/modelado-3d.webp" alt="Modelo 3D de un caballo de ajedrez en malla" loading="lazy">
+            </button>
+            <div class="card__body">
+              <h3>Modelado 3D</h3>
+              <p>Modelado de piezas para animación e impresión.</p>
+              <ul class="tags"><li>Blender</li></ul>
+            </div>
+          </article>
+          <article class="card reveal">
+            <button class="card__media shot" data-full="assets/img/otros.webp" aria-label="Ampliar imagen">
+              <img src="assets/img/otros.webp" alt="Castillo impreso en 3D junto a su modelo en el portátil" loading="lazy">
+            </button>
+            <div class="card__body">
+              <h3>Impresión 3D</h3>
+              <p>Del modelo digital a la pieza física.</p>
+              <ul class="tags"><li>Impresión 3D</li></ul>
+            </div>
+          </article>
+          <article class="card reveal">
+            <div class="card__media">
+              <video src="assets/img/docencia.mp4#t=0.1" muted loop playsinline preload="metadata" class="autoplay" aria-label="Video de clases de robótica"></video>
+            </div>
+            <div class="card__body">
+              <h3>Docencia en robótica</h3>
+              <p>Clases de programación, electrónica y robótica en secundaria.</p>
+              <ul class="tags"><li>Educación</li><li>STEM</li></ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCIA -->
+    <section class="section" id="experiencia">
+      <div class="container two-col">
+        <div>
+          <header class="section__head reveal">
+            <p class="eyebrow">Experiencia</p>
+            <h2>Trayectoria</h2>
+          </header>
+          <ol class="timeline">
+            <li class="reveal">
+              <span class="timeline__date">May 2026 — Actualidad</span>
+              <h3>Coach de Robótica y Programación</h3>
+              <p class="timeline__org">Robokids</p>
+              <p>Clases de robótica, programación y electrónica con ESP32, simulación en Wokwi y modelado 3D.</p>
+            </li>
+            <li class="reveal">
+              <span class="timeline__date">Dic 2024 — Ene 2025</span>
+              <h3>Miembro del Centro Innova</h3>
+              <p class="timeline__org">Universidad del Magdalena</p>
+              <p>Recolección, seguimiento y control de la información de proyectos de intervención social.</p>
+            </li>
+            <li class="reveal">
+              <span class="timeline__date">Ene 2024 — May 2025</span>
+              <h3>Profesor de Programación y Robótica</h3>
+              <p class="timeline__org">IED Liceo Saber</p>
+              <p>Programación, electrónica y robótica en secundaria con Arduino, ESP32, Tinkercad y Wokwi.</p>
+            </li>
+            <li class="reveal">
+              <span class="timeline__date">Ene 2023 — Nov 2023</span>
+              <h3>Profesor de Tecnología</h3>
+              <p class="timeline__org">IED San Pedro Alejandrino</p>
+              <p>Enseñanza de tecnología y pensamiento computacional en educación básica y media.</p>
+            </li>
+            <li class="reveal">
+              <span class="timeline__date">Ene 2022 — Jul 2022</span>
+              <h3>Desarrollador Web Fullstack</h3>
+              <p class="timeline__org">Independiente</p>
+              <p>Aplicaciones web a medida y sistemas con bases de datos para clientes.</p>
+            </li>
+          </ol>
+        </div>
+
+        <div>
+          <header class="section__head reveal">
+            <p class="eyebrow">Formación</p>
+            <h2>Estudios</h2>
+          </header>
+          <div class="edu">
+            <article class="edu__card edu__card--main reveal">
+              <svg class="ico"><use href="#i-cap"/></svg>
+              <div>
+                <span class="timeline__date">2021 — 2025</span>
+                <h3>Licenciatura en Tecnología y Robótica</h3>
+                <p>Universidad del Magdalena</p>
+              </div>
+            </article>
+            <article class="edu__card reveal">
+              <svg class="ico"><use href="#i-award"/></svg>
+              <div>
+                <span class="timeline__date">2024</span>
+                <h3>Curso de Investigación</h3>
+                <p>Fundación Universitaria Los Libertadores</p>
+              </div>
+            </article>
+            <article class="edu__card reveal">
+              <svg class="ico"><use href="#i-award"/></svg>
+              <div>
+                <span class="timeline__date">2023</span>
+                <h3>Curso de Propiedad Intelectual</h3>
+                <p>Superintendencia de Industria y Comercio</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GITHUB -->
+    <section class="section section--alt" id="github">
+      <div class="container">
+        <header class="section__head section__head--row reveal">
+          <div>
+            <p class="eyebrow">Código abierto</p>
+            <h2>En GitHub</h2>
+          </div>
+          <a href="https://github.com/mozoeduth-source" target="_blank" rel="noopener" class="btn btn--ghost"><svg class="ico"><use href="#i-github"/></svg> @mozoeduth-source</a>
+        </header>
+        <div class="repos" id="repos" aria-live="polite">
+          <p class="repos__msg">Cargando repositorios…</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="section" id="contacto">
+      <div class="container">
+        <div class="contact reveal">
+          <div>
+            <p class="eyebrow">Contacto</p>
+            <h2>¿Hablamos de tu proyecto?</h2>
+            <p class="lead">Disponible para proyectos freelance, colaboraciones y oportunidades laborales.</p>
+          </div>
+          <div class="contact__links">
+            <a href="mailto:mozoeduth@gmail.com"><svg class="ico"><use href="#i-mail"/></svg>mozoeduth@gmail.com</a>
+            <a href="tel:+573242960554"><svg class="ico"><use href="#i-phone"/></svg>+57 324 296 0554</a>
+            <a href="https://github.com/mozoeduth-source" target="_blank" rel="noopener"><svg class="ico"><use href="#i-github"/></svg>github.com/mozoeduth-source</a>
+            <span><svg class="ico"><use href="#i-pin"/></svg>Santa Marta, Colombia</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year">2026</span> Eduth Jose Mozo Vargas</p>
+      <p>Hecho con HTML, CSS y JavaScript</p>
+    </div>
+  </footer>
+
+  <!-- Visor de imágenes -->
+  <dialog class="lightbox" id="lightbox">
+    <button class="lightbox__close" aria-label="Cerrar"><svg class="ico"><use href="#i-close"/></svg></button>
+    <img alt="">
+  </dialog>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

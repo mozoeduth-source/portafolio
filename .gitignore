@@ -1,0 +1,13 @@
+# Versión anterior y copias de respaldo (no se publican)
+portfolio_eduth.html
+Nueva carpeta/
+complementos/
+_respaldo/
+
+# Configuración local de herramientas
+.claude/
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
