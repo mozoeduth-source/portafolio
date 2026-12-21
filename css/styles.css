@@ -93,7 +93,7 @@ h1, h2, h3 { font-family: var(--font-display); line-height: 1.15; letter-spacing
 .nav.is-scrolled { background: rgba(7, 8, 12, .75); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border-color: var(--line); }
 .nav__inner { height: 100%; display: flex; align-items: center; justify-content: space-between; }
 .brand { display: flex; align-items: center; gap: .6rem; font-family: var(--font-mono); font-size: 1rem; }
-.brand img { width: 40px; height: 40px; border-radius: 10px; object-fit: cover; }
+.brand img { width: 48px; height: 48px; flex-shrink: 0; image-rendering: pixelated; }
 .brand b { color: var(--cyan); font-weight: 500; }
 .nav__links { display: flex; align-items: center; gap: .35rem; }
 .nav__links a {
