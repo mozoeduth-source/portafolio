@@ -6,10 +6,18 @@
   <title>Eduth Mozo — Desarrollador Web y de Videojuegos</title>
   <meta name="description" content="Portafolio de Eduth Jose Mozo Vargas: desarrollador web (React, Angular, Next.js, PHP), videojuegos en Godot y docente de tecnología y robótica en Santa Marta, Colombia.">
   <meta name="theme-color" content="#07080c">
+  <link rel="canonical" href="https://mozoeduth-source.github.io/portafolio/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CO">
+  <meta property="og:site_name" content="Eduth Mozo">
+  <meta property="og:url" content="https://mozoeduth-source.github.io/portafolio/">
   <meta property="og:title" content="Eduth Mozo — Desarrollador Web y de Videojuegos">
   <meta property="og:description" content="Desarrollo web, videojuegos en Godot y robótica educativa.">
-  <meta property="og:image" content="assets/img/voltstate-constructor.webp">
-  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://mozoeduth-source.github.io/portafolio/assets/img/voltstate-constructor.webp">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:image:alt" content="Constructor de robots de Voltstate, videojuego en pixel art hecho en Godot">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="assets/img/logo-cat.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -34,6 +42,7 @@
       <symbol id="i-cap" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></g></symbol>
       <symbol id="i-cube" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="m12 2 9 5v10l-9 5-9-5V7l9-5Z"/><path d="m3 7 9 5 9-5M12 12v10"/></g></symbol>
       <symbol id="i-award" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.5 13 17 22l-5-3-5 3 1.5-9"/></g></symbol>
+      <symbol id="i-download" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m-5-5 5 5 5-5M4 21h16"/></symbol>
       <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></symbol>
       <symbol id="i-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></symbol>
     </defs>
@@ -73,6 +82,7 @@
           <p class="lead">Desarrollador web y de videojuegos, y docente de Tecnología y Robótica. Me gusta convertir la electrónica y el código en experiencias que se puedan tocar, jugar y aprender.</p>
           <div class="hero__cta">
             <a href="#proyectos" class="btn btn--primary">Ver proyectos <svg class="ico"><use href="#i-arrow"/></svg></a>
+            <a href="assets/cv/Hoja-de-vida-Eduth-Mozo-Vargas.pdf" download class="btn btn--ghost"><svg class="ico"><use href="#i-download"/></svg> Hoja de vida (PDF)</a>
             <a href="https://github.com/mozoeduth-source" target="_blank" rel="noopener" class="btn btn--ghost"><svg class="ico"><use href="#i-github"/></svg> GitHub</a>
           </div>
           <ul class="hero__facts">
@@ -87,7 +97,7 @@
             <img src="assets/img/voltstate-camina.gif" alt="El ingeniero de Voltstate caminando, animación en pixel art" class="pixel" width="784" height="528">
           </div>
           <div class="float-card float-card--a"><svg class="ico"><use href="#i-gamepad"/></svg><div><b>Voltstate</b><small>en desarrollo</small></div></div>
-          <div class="float-card float-card--b"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="" width="22" height="22"><div><b>8 tecnologías</b><small>web</small></div></div>
+          <div class="float-card float-card--b"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="" width="22" height="22"><div><b>8 tecnologías web</b><small>15 en todo el stack</small></div></div>
         </div>
       </div>
     </section>
@@ -200,12 +210,12 @@
         <div class="cards">
           <article class="card reveal">
             <button class="card__media shot" data-full="assets/img/destacado.webp" aria-label="Ampliar imagen">
-              <img src="assets/img/destacado.webp" alt="Detección de los puntos de la mano con visión por computador" loading="lazy">
+              <img src="assets/img/destacado.webp" alt="Detección de los puntos de la mano para interpretar lenguaje de señas con visión por computador" loading="lazy">
             </button>
             <div class="card__body">
-              <h3>Seguimiento de manos</h3>
-              <p>Detección de los puntos clave de la mano con visión por computador.</p>
-              <ul class="tags"><li>Visión artificial</li></ul>
+              <h3>Intérprete de lenguaje de señas</h3>
+              <p>Sistema de visión por computador que detecta las manos y sus puntos clave para reconocer señas del lenguaje de señas e interpretarlas.</p>
+              <ul class="tags"><li>OpenCV</li><li>MediaPipe</li><li>YOLO</li><li>Visión artificial</li></ul>
             </div>
           </article>
           <article class="card reveal">
@@ -250,7 +260,10 @@
           </article>
           <article class="card reveal">
             <div class="card__media">
-              <video src="assets/img/docencia.mp4#t=0.1" muted loop playsinline preload="metadata" class="autoplay" aria-label="Video de clases de robótica"></video>
+              <video muted loop playsinline autoplay preload="metadata" class="autoplay" aria-label="Video de clases de robótica">
+                <source src="assets/img/docencia.mp4#t=0.1" type="video/mp4">
+                <a href="assets/img/docencia.mp4">Ver el video de clases de robótica</a>
+              </video>
             </div>
             <div class="card__body">
               <h3>Docencia en robótica</h3>
@@ -296,7 +309,7 @@
               <p>Enseñanza de tecnología y pensamiento computacional en educación básica y media.</p>
             </li>
             <li class="reveal">
-              <span class="timeline__date">Ene 2022 — Jul 2022</span>
+              <span class="timeline__date">Feb 2022 — May 2022</span>
               <h3>Desarrollador Web Fullstack</h3>
               <p class="timeline__org">Independiente</p>
               <p>Aplicaciones web a medida y sistemas con bases de datos para clientes.</p>
@@ -321,17 +334,17 @@
             <article class="edu__card reveal">
               <svg class="ico"><use href="#i-award"/></svg>
               <div>
-                <span class="timeline__date">2024</span>
-                <h3>Curso de Investigación</h3>
+                <span class="timeline__date">Ene 2024</span>
+                <h3>Formación en investigación, Módulo II: Elementos de un proyecto de investigación</h3>
                 <p>Fundación Universitaria Los Libertadores</p>
               </div>
             </article>
             <article class="edu__card reveal">
               <svg class="ico"><use href="#i-award"/></svg>
               <div>
-                <span class="timeline__date">2023</span>
-                <h3>Curso de Propiedad Intelectual</h3>
-                <p>Superintendencia de Industria y Comercio</p>
+                <span class="timeline__date">Jul 2023</span>
+                <h3>El Diseño, un camino hacia la Innovación</h3>
+                <p>Superintendencia de Industria y Comercio · curso virtual</p>
               </div>
             </article>
           </div>
@@ -350,7 +363,22 @@
           <a href="https://github.com/mozoeduth-source" target="_blank" rel="noopener" class="btn btn--ghost"><svg class="ico"><use href="#i-github"/></svg> @mozoeduth-source</a>
         </header>
         <div class="repos" id="repos" aria-live="polite">
-          <p class="repos__msg">Cargando repositorios…</p>
+          <!-- Lista fija: se ve aunque falle la API de GitHub; main.js la reemplaza si carga -->
+          <a class="repo" href="https://github.com/mozoeduth-source/voltstate-showcase" target="_blank" rel="noopener">
+            <span class="repo__name">voltstate-showcase<svg class="ico"><use href="#i-external"/></svg></span>
+            <p>Capturas y muestras de código de Voltstate, videojuego en Godot.</p>
+            <span class="repo__meta"><span class="repo__lang" style="--lang:#355570">GDScript</span></span>
+          </a>
+          <a class="repo" href="https://github.com/mozoeduth-source/microcontrol-game" target="_blank" rel="noopener">
+            <span class="repo__name">microcontrol-game<svg class="ico"><use href="#i-external"/></svg></span>
+            <p>Prototipo en Godot: arma un robot con piezas de circuito y prográmalo con bloques.</p>
+            <span class="repo__meta"><span class="repo__lang" style="--lang:#355570">GDScript</span></span>
+          </a>
+          <a class="repo" href="https://github.com/mozoeduth-source/portafolio" target="_blank" rel="noopener">
+            <span class="repo__name">portafolio<svg class="ico"><use href="#i-external"/></svg></span>
+            <p>Este portafolio web, hecho con HTML, CSS y JavaScript.</p>
+            <span class="repo__meta"><span class="repo__lang" style="--lang:#e34c26">HTML</span></span>
+          </a>
         </div>
       </div>
     </section>
@@ -368,6 +396,7 @@
             <a href="mailto:mozoeduth@gmail.com"><svg class="ico"><use href="#i-mail"/></svg>mozoeduth@gmail.com</a>
             <a href="tel:+573242960554"><svg class="ico"><use href="#i-phone"/></svg>+57 324 296 0554</a>
             <a href="https://github.com/mozoeduth-source" target="_blank" rel="noopener"><svg class="ico"><use href="#i-github"/></svg>github.com/mozoeduth-source</a>
+            <a href="assets/cv/Hoja-de-vida-Eduth-Mozo-Vargas.pdf" download><svg class="ico"><use href="#i-download"/></svg>Descargar hoja de vida (PDF)</a>
             <span><svg class="ico"><use href="#i-pin"/></svg>Santa Marta, Colombia</span>
           </div>
         </div>

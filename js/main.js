@@ -81,11 +81,14 @@
     reposEl.innerHTML = `<p class="repos__msg">${msg} <a href="https://github.com/${GITHUB_USER}" target="_blank" rel="noopener" style="color:var(--cyan)">Ver perfil en GitHub →</a></p>`;
   };
 
-  fetch(`https://api.github.com/users/${GITHUB_USER}/repos?sort=pushed&per_page=30`)
+  // Si la API tarda o falla, se queda la lista fija que ya viene en el HTML
+  const ctrl = 'AbortController' in window ? new AbortController() : null;
+  const timer = ctrl && setTimeout(() => ctrl.abort(), 8000);
+  fetch(`https://api.github.com/users/${GITHUB_USER}/repos?sort=pushed&per_page=30`, ctrl ? { signal: ctrl.signal } : {})
     .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(repos => {
       const list = repos.filter(r => !r.fork).slice(0, 6);
-      if (!list.length) return reposFallback('Aún no hay repositorios públicos.');
+      if (!list.length) return;
       reposEl.innerHTML = list.map(r => `
         <a class="repo" href="${esc(r.html_url)}" target="_blank" rel="noopener">
           <span class="repo__name">${esc(r.name)}<svg class="ico"><use href="#i-external"/></svg></span>
@@ -96,5 +99,6 @@
           </span>
         </a>`).join('');
     })
-    .catch(() => reposFallback('No se pudieron cargar los repositorios.'));
+    .catch(() => { if (!reposEl.querySelector('.repo')) reposFallback('No se pudieron cargar los repositorios.'); })
+    .finally(() => timer && clearTimeout(timer));
 })();
