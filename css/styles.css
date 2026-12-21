@@ -177,6 +177,11 @@ h1, h2, h3 { font-family: var(--font-display); line-height: 1.15; letter-spacing
   transition: border-color .3s ease;
 }
 .stack__group:first-child { grid-row: span 2; }
+.stack__group--wide { grid-column: 1 / -1; }
+.stack__group--learning { border-style: dashed; background: transparent; }
+.learning-tag { margin-left: .3rem; padding: .15rem .55rem; border: 1px solid var(--line-2); border-radius: 999px; font-family: var(--font-mono); font-size: .72rem; font-weight: 500; color: var(--cyan); }
+.learning-note { margin: -.6rem 0 1.1rem; font-size: .9rem; color: var(--muted); }
+.stack__group--learning .chips li { opacity: .85; }
 .stack__group:hover { border-color: var(--line-2); }
 .stack__group h3 { display: flex; align-items: center; gap: .6rem; font-size: 1.05rem; margin-bottom: 1.2rem; color: var(--muted); font-weight: 600; }
 .stack__group h3 .ico { color: var(--cyan); }
